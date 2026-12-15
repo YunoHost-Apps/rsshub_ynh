@@ -13,6 +13,8 @@ ynh_script_progression "Restoring the app main directory..."
 
 ynh_restore "$install_dir"
 
+ynh_hide_warnings npm install -g pnpm@12
+
 #=================================================
 # RESTORE THE PHP-FPM CONFIGURATION
 #=================================================
