@@ -7,7 +7,7 @@ name = "RSSHub"
 description.en = "Extensible RSS feed aggregator"
 description.fr = "Agrégateur de flux RSS extensible"
 
-version = "2026.12.13~ynh1"
+version = "2026.12.13~ynh2"
 
 maintainers = []
 
