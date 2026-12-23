@@ -7,7 +7,7 @@ name = "RSSHub"
 description.en = "Extensible RSS feed aggregator"
 description.fr = "Agrégateur de flux RSS extensible"
 
-version = "2026.12.13~ynh2"
+version = "2026.12.20~ynh1"
 
 maintainers = []
 
@@ -48,8 +48,8 @@ ram.runtime = "600M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/DIYgod/RSSHub/archive/86e92edcb5bb278e67170d4914a809eb188a0be8.tar.gz"
-    sha256 = "b44ac5a95601143cab33e7816d915e37d8d1a520bc4a783165667e3357002543"
+    url = "https://github.com/DIYgod/RSSHub/archive/509eb65a20186909f4372fa7cc7ec3772fcb7546.tar.gz"
+    sha256 = "29ab56e6ee2f39139c77b5fc092e66c5df2db3dc6e90b52144e200468e3ff605"
     autoupdate.upstream = "https://github.com/DIYgod/RSSHub"
     autoupdate.strategy = "latest_github_commit"
 
